@@ -329,6 +329,22 @@
       "title": "France vs Italy: every match, decade by decade",
       "when": "2026-11-29T02:32",
       "slot": "2026-11-29T02:00"
+    },
+    {
+      "id": "6b0be79af9cf5c1791d26b64",
+      "lang": "en",
+      "topic": "fallback:blind-ranking-expert-mode-dutch-players",
+      "title": "Marble Cup (29 Nov): 16 nations, one winner",
+      "when": "2026-11-29T20:55",
+      "slot": "2026-11-29T21:00"
+    },
+    {
+      "id": "6b0bee03b56e873bf23dc99f",
+      "lang": "en",
+      "topic": "the-marble-league-season-1-matchday-3",
+      "title": "The Marble League, season 1: matchday 3",
+      "when": "2026-11-30T02:20",
+      "slot": "2026-11-30T02:00"
     }
   ],
   "en": [
@@ -373,6 +389,8 @@
     "manchester-city-vs-manchester-united-every-manchester-derby-decade-by-",
     "marble-tournament-the-16-biggest-asian-clubs",
     "fallback:flamengo-s-10-all-time-top-scorers",
-    "france-vs-italy-every-match-decade-by-decade"
+    "france-vs-italy-every-match-decade-by-decade",
+    "fallback:blind-ranking-expert-mode-dutch-players",
+    "the-marble-league-season-1-matchday-3"
   ]
 }
