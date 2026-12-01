@@ -361,6 +361,22 @@
       "title": "Marble Cup (1 Dec): 16 nations, one winner",
       "when": "2026-12-01T02:18",
       "slot": "2026-12-01T02:00"
+    },
+    {
+      "id": "6b0e9fbcc7489b42f260e8ee",
+      "lang": "en",
+      "topic": "fallback:manchester-united-vs-liverpool-the-race-for-trophies",
+      "title": "Marble Cup (1 Dec): 16 nations, one winner",
+      "when": "2026-12-01T21:27",
+      "slot": "2026-12-01T21:00"
+    },
+    {
+      "id": "6b0ea6dec12d4be0739197e4",
+      "lang": "en",
+      "topic": "fallback:blind-ranking-2000s-edition-england-strikers",
+      "title": "Marble Cup (2 Dec): 16 nations, one winner",
+      "when": "2026-12-02T01:49",
+      "slot": "2026-12-02T02:00"
     }
   ],
   "en": [
@@ -409,6 +425,8 @@
     "fallback:blind-ranking-expert-mode-dutch-players",
     "the-marble-league-season-1-matchday-3",
     "fallback:arsenal-vs-tottenham-the-race-for-trophies",
-    "fallback:60-seconds-name-5-players-who-played-for-psg-and-barcelona"
+    "fallback:60-seconds-name-5-players-who-played-for-psg-and-barcelona",
+    "fallback:manchester-united-vs-liverpool-the-race-for-trophies",
+    "fallback:blind-ranking-2000s-edition-england-strikers"
   ]
 }
