@@ -393,6 +393,22 @@
       "title": "Marble Cup (3 Dec): 16 nations, one winner",
       "when": "2026-12-03T02:01",
       "slot": "2026-12-03T02:00"
+    },
+    {
+      "id": "6b11456cea6b737ea381810c",
+      "lang": "en",
+      "topic": "fallback:every-la-liga-champion-year-by-year",
+      "title": "Marble Cup (3 Dec): 16 nations, one winner",
+      "when": "2026-12-03T21:00",
+      "slot": "2026-12-03T21:00"
+    },
+    {
+      "id": "6b114ed6801992221f8fe55e",
+      "lang": "en",
+      "topic": "fallback:marble-tournament-16-england-legends",
+      "title": "Marble Cup (4 Dec): 16 nations, one winner",
+      "when": "2026-12-04T02:11",
+      "slot": "2026-12-04T02:00"
     }
   ],
   "en": [
@@ -445,6 +461,8 @@
     "fallback:manchester-united-vs-liverpool-the-race-for-trophies",
     "fallback:blind-ranking-2000s-edition-england-strikers",
     "fallback:every-euros-winner-year-by-year",
-    "fallback:60-seconds-name-8-nigeria-players"
+    "fallback:60-seconds-name-8-nigeria-players",
+    "fallback:every-la-liga-champion-year-by-year",
+    "fallback:marble-tournament-16-england-legends"
   ]
 }
