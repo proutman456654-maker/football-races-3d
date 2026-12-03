@@ -1,0 +1,131 @@
+{
+ "format": "top",
+ "lang": "en",
+ "title": "Italy's 10 all-time top scorers",
+ "unit": "GOALS",
+ "club": {
+  "name": "ITALY",
+  "pattern": "plain",
+  "colors": [
+   "#0066b3",
+   "#ffffff",
+   "#c9a227"
+  ]
+ },
+ "hook": {
+  "small": "THE 10 GREATEST SCORERS",
+  "big": "IN ITALY HISTORY",
+  "question": "WHO'S NO. 1?"
+ },
+ "items": [
+  {
+   "rank": 10,
+   "name": "VIERI",
+   "full": "Christian Vieri",
+   "value": 23,
+   "years": "1997–2005",
+   "country": "Italy",
+   "note": "LEVEL WITH GRAZIANI ON 23"
+  },
+  {
+   "rank": 9,
+   "name": "GRAZIANI",
+   "full": "Francesco Graziani",
+   "value": 23,
+   "years": "1975–1983",
+   "country": "Italy"
+  },
+  {
+   "rank": 8,
+   "name": "INZAGHI",
+   "full": "Filippo Inzaghi",
+   "value": 25,
+   "years": "1997–2007",
+   "country": "Italy"
+  },
+  {
+   "rank": 7,
+   "name": "ALTOBELLI",
+   "full": "Alessandro Altobelli",
+   "value": 25,
+   "years": "1980–1988",
+   "country": "Italy"
+  },
+  {
+   "rank": 6,
+   "name": "BALONCIERI",
+   "full": "Adolfo Baloncieri",
+   "value": 25,
+   "years": "1920–1930",
+   "country": "Italy",
+   "note": "LEVEL ON 25 WITH 2 OTHERS"
+  },
+  {
+   "rank": 5,
+   "name": "DEL PIERO",
+   "full": "Alessandro Del Piero",
+   "value": 27,
+   "years": "1995–2008",
+   "country": "Italy",
+   "note": "27 GOALS IN 91 GAMES"
+  },
+  {
+   "rank": 4,
+   "name": "BAGGIO",
+   "full": "Roberto Baggio",
+   "value": 27,
+   "years": "1988–2004",
+   "country": "Italy"
+  },
+  {
+   "rank": 3,
+   "name": "PIOLA",
+   "full": "Silvio Piola",
+   "value": 30,
+   "years": "1935–1952",
+   "country": "Italy",
+   "note": "30 GOALS IN JUST 34 GAMES"
+  },
+  {
+   "rank": 2,
+   "name": "MEAZZA",
+   "full": "Giuseppe Meazza",
+   "value": 33,
+   "years": "1930–1939",
+   "country": "Italy",
+   "note": "33 GOALS IN 53 GAMES"
+  },
+  {
+   "rank": 1,
+   "name": "RIVA",
+   "full": "Gigi Riva",
+   "value": 35,
+   "years": "1965–1974",
+   "country": "Italy",
+   "note": "THE ALL-TIME RECORD"
+  }
+ ],
+ "end": {
+  "one": {
+   "big": "RIVA: 35 GOALS",
+   "small": "ITALY'S ALL-TIME TOP SCORER"
+  },
+  "two": {
+   "big": "WHO'S MISSING FROM THIS TOP 10?",
+   "small": "COMMENT THEIR NAME",
+   "tiny": "Follow for the next top 10"
+  },
+  "foot": "Source: Wikipedia (FIGC figures), men's team, as of 2 October 2026."
+ },
+ "music": {
+  "file": "assets/music/sonican-epic-orchestral-music-dramatic-loop-467131.mp3",
+  "credit": "",
+  "pulse": 1.11732,
+  "phase": 0.035,
+  "hook_pulses": 3,
+  "end_pulses": 6,
+  "end_beats": 10,
+  "entry_pulse_index": 16
+ },
+ "caption": "Italy's 10 greatest scorers ever ⚽ Riva, Meazza, Piola, Baggio, Del Piero… will anyone ever beat 35? 👇\n#italy #azzurri #football #soccer #italia"
+}
