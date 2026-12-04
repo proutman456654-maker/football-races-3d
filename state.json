@@ -409,6 +409,22 @@
       "title": "Marble Cup (4 Dec): 16 nations, one winner",
       "when": "2026-12-04T02:11",
       "slot": "2026-12-04T02:00"
+    },
+    {
+      "id": "6b1281cccb8b02957337f556",
+      "lang": "en",
+      "topic": "fallback:every-mls-cup-winner-year-by-year",
+      "title": "Marble Cup (4 Dec): 16 nations, one winner",
+      "when": "2026-12-04T21:06",
+      "slot": "2026-12-04T21:00"
+    },
+    {
+      "id": "6b128792b0500361b7d4a1c4",
+      "lang": "en",
+      "topic": "premier-league-weekend-the-marbles-play-8-real-games-4-dec",
+      "title": "Premier League weekend: the marbles play 8 real games (4 Dec)",
+      "when": "2026-12-05T02:19",
+      "slot": "2026-12-05T02:00"
     }
   ],
   "en": [
@@ -463,6 +479,8 @@
     "fallback:every-euros-winner-year-by-year",
     "fallback:60-seconds-name-8-nigeria-players",
     "fallback:every-la-liga-champion-year-by-year",
-    "fallback:marble-tournament-16-england-legends"
+    "fallback:marble-tournament-16-england-legends",
+    "fallback:every-mls-cup-winner-year-by-year",
+    "premier-league-weekend-the-marbles-play-8-real-games-4-dec"
   ]
 }
