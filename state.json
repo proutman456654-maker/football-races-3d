@@ -425,6 +425,22 @@
       "title": "Premier League weekend: the marbles play 8 real games (4 Dec)",
       "when": "2026-12-05T02:19",
       "slot": "2026-12-05T02:00"
+    },
+    {
+      "id": "6b13d1e181cd0196483a8c51",
+      "lang": "en",
+      "topic": "gerrard-vs-lampard-goals-year-by-year",
+      "title": "Gerrard vs Lampard: goals, year by year",
+      "when": "2026-12-05T20:58",
+      "slot": "2026-12-05T21:00"
+    },
+    {
+      "id": "6b13d789c3901fde02aad81f",
+      "lang": "en",
+      "topic": "fallback:blind-ranking-expert-mode-french-players",
+      "title": "Marble Cup (6 Dec): 16 nations, one winner",
+      "when": "2026-12-06T02:00",
+      "slot": "2026-12-06T02:00"
     }
   ],
   "en": [
@@ -481,6 +497,8 @@
     "fallback:every-la-liga-champion-year-by-year",
     "fallback:marble-tournament-16-england-legends",
     "fallback:every-mls-cup-winner-year-by-year",
-    "premier-league-weekend-the-marbles-play-8-real-games-4-dec"
+    "premier-league-weekend-the-marbles-play-8-real-games-4-dec",
+    "gerrard-vs-lampard-goals-year-by-year",
+    "fallback:blind-ranking-expert-mode-french-players"
   ]
 }
