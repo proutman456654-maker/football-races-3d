@@ -441,6 +441,22 @@
       "title": "Marble Cup (6 Dec): 16 nations, one winner",
       "when": "2026-12-06T02:00",
       "slot": "2026-12-06T02:00"
+    },
+    {
+      "id": "6b1520055540ba3b4ca3d762",
+      "lang": "en",
+      "topic": "fallback:marble-penalties-argentina-vs-france",
+      "title": "Marble Cup (6 Dec): 16 nations, one winner",
+      "when": "2026-12-06T21:27",
+      "slot": "2026-12-06T21:00"
+    },
+    {
+      "id": "6b15244e676e5b60d648140f",
+      "lang": "en",
+      "topic": "the-marble-league-season-1-matchday-4",
+      "title": "The Marble League, season 1: matchday 4",
+      "when": "2026-12-07T02:24",
+      "slot": "2026-12-07T02:00"
     }
   ],
   "en": [
@@ -499,6 +515,8 @@
     "fallback:every-mls-cup-winner-year-by-year",
     "premier-league-weekend-the-marbles-play-8-real-games-4-dec",
     "gerrard-vs-lampard-goals-year-by-year",
-    "fallback:blind-ranking-expert-mode-french-players"
+    "fallback:blind-ranking-expert-mode-french-players",
+    "fallback:marble-penalties-argentina-vs-france",
+    "the-marble-league-season-1-matchday-4"
   ]
 }
