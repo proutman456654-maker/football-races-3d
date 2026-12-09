@@ -1,20 +1,6 @@
 {
   "posts": [
     {
-      "id": "6af072ed01a53ad3def52fd7",
-      "lang": "en",
-      "topic": "messi-vs-ronaldo-club-goals-year-by-year",
-      "title": "Messi vs Ronaldo: club goals, year by year",
-      "when": "2026-11-09T21:00"
-    },
-    {
-      "id": "6af072f301a53ad3def5300a",
-      "lang": "en",
-      "topic": "the-underdog-cup-16-nations-that-never-won-a-world-cup",
-      "title": "The Underdog Cup: 16 nations that never won a World Cup",
-      "when": "2026-11-10T02:00"
-    },
-    {
       "id": "6af072fa01a53ad3def5306e",
       "lang": "en",
       "topic": "psg-s-10-all-time-top-scorers",
@@ -475,6 +461,22 @@
       "title": "Marble Cup (9 Dec): 16 nations, one winner",
       "when": "2026-12-09T02:35",
       "slot": "2026-12-09T02:00"
+    },
+    {
+      "id": "6b192163a52a832c6ffa000f",
+      "lang": "en",
+      "topic": "fallback:blind-ranking-captains",
+      "title": "Marble Cup (9 Dec): 16 nations, one winner",
+      "when": "2026-12-09T20:33",
+      "slot": "2026-12-09T21:00"
+    },
+    {
+      "id": "6b1927230ed44152908c117b",
+      "lang": "en",
+      "topic": "fallback:real-madrid-vs-barcelona-the-race-for-trophies",
+      "title": "Marble Cup (10 Dec): 16 nations, one winner",
+      "when": "2026-12-10T01:46",
+      "slot": "2026-12-10T02:00"
     }
   ],
   "en": [
@@ -539,6 +541,8 @@
     "fallback:60-seconds-name-the-last-5-manchester-united-managers",
     "champions-league-matchday-6-the-marbles-verdict",
     "fallback:every-liverpool-trophy-year-by-year",
-    "fallback:marble-penalties-england-vs-germany"
+    "fallback:marble-penalties-england-vs-germany",
+    "fallback:blind-ranking-captains",
+    "fallback:real-madrid-vs-barcelona-the-race-for-trophies"
   ]
 }
