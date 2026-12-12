@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "6af5806322448d6ed3181aa2",
-      "lang": "en",
-      "topic": "every-copa-america-winner-year-by-year",
-      "title": "Every Copa América winner, year by year",
-      "when": "2026-11-12T21:26",
-      "slot": "2026-11-12T21:00"
-    },
-    {
-      "id": "6af585a3e85702e5de80879c",
-      "lang": "en",
-      "topic": "marble-tournament-the-16-greatest-teams-in-history",
-      "title": "Marble tournament: the 16 greatest teams in history",
-      "when": "2026-11-13T01:32",
-      "slot": "2026-11-13T02:00"
-    },
-    {
       "id": "6af6d2d2b564fd6cc8a0c30d",
       "lang": "en",
       "topic": "real-madrid-vs-barcelona-every-clasico-decade-by-decade",
@@ -479,6 +463,22 @@
       "title": "Marble Cup (12 Dec): 16 nations, one winner",
       "when": "2026-12-12T01:47",
       "slot": "2026-12-12T02:00"
+    },
+    {
+      "id": "6b1c9b3ed633235170579ed9",
+      "lang": "en",
+      "topic": "fallback:ballon-d-or-winners-by-club-year-by-year",
+      "title": "Marble Cup (12 Dec): 16 nations, one winner",
+      "when": "2026-12-12T20:30",
+      "slot": "2026-12-12T21:00"
+    },
+    {
+      "id": "6b1ca0d36d64f11c232e20e0",
+      "lang": "en",
+      "topic": "chelsea-vs-tottenham-every-match-decade-by-decade",
+      "title": "Chelsea vs Tottenham: every match, decade by decade",
+      "when": "2026-12-13T01:48",
+      "slot": "2026-12-13T02:00"
     }
   ],
   "en": [
@@ -549,6 +549,8 @@
     "fallback:60-seconds-name-8-argentina-players",
     "fallback:every-manchester-united-trophy-year-by-year",
     "premier-league-weekend-the-marbles-play-8-real-games-11-dec",
-    "fallback:blind-ranking-expert-mode-brazilians"
+    "fallback:blind-ranking-expert-mode-brazilians",
+    "fallback:ballon-d-or-winners-by-club-year-by-year",
+    "chelsea-vs-tottenham-every-match-decade-by-decade"
   ]
 }
