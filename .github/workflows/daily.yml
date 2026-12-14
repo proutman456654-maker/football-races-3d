@@ -8,6 +8,9 @@ on:
   schedule:   # turned on 8 Nov 2026, after a test render on GitHub matched the PC render frame for frame
     - cron: "17 7 * * *"    # 07:17 UTC = 08:17 Paris in winter: GitHub often starts 30-60 min late, the posts are at 21:00 and 02:00
     - cron: "47 12 * * *"   # backup in case GitHub skipped the first one; it skips videos already scheduled
+  push:   # the nightly Claude task changes this file: GitHub starts at once (its own clock ran 14 h late in Dec 2026)
+    branches: [main]
+    paths: [".github/trigger/daily.txt"]
   workflow_dispatch:        # "Run workflow" button for tests
     inputs:
       mode:
