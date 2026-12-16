@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "6afadb4c78619696369e936b",
-      "lang": "en",
-      "topic": "every-gold-cup-winner-year-by-year",
-      "title": "Every Gold Cup winner, year by year",
-      "when": "2026-11-16T20:39",
-      "slot": "2026-11-16T21:00"
-    },
-    {
-      "id": "6afae50d6a5f3e8c38e9e2ff",
-      "lang": "en",
-      "topic": "kane-vs-shearer-premier-league-goals-season-by-season",
-      "title": "Kane vs Shearer: Premier League goals, season by season",
-      "when": "2026-11-17T02:18",
-      "slot": "2026-11-17T02:00"
-    },
-    {
       "id": "6afc16accfba659022591a36",
       "lang": "en",
       "topic": "marble-tournament-the-16-best-nations-in-history",
@@ -479,6 +463,22 @@
       "title": "Marble Cup (16 Dec): 16 nations, one winner",
       "when": "2026-12-16T02:10",
       "slot": "2026-12-16T02:00"
+    },
+    {
+      "id": "6b21f7ded986a4105becaa5b",
+      "lang": "en",
+      "topic": "fallback:the-manager-of-every-champions-league-winner",
+      "title": "Marble Cup (16 Dec): 16 nations, one winner",
+      "when": "2026-12-16T21:22",
+      "slot": "2026-12-16T21:00"
+    },
+    {
+      "id": "6b21fccf7a66353e2c6238c6",
+      "lang": "en",
+      "topic": "fallback:marble-penalties-nigeria-vs-ghana",
+      "title": "Marble Cup (17 Dec): 16 nations, one winner",
+      "when": "2026-12-17T01:53",
+      "slot": "2026-12-17T02:00"
     }
   ],
   "en": [
@@ -557,6 +557,8 @@
     "fallback:marble-penalties-manchester-united-vs-liverpool",
     "fallback:every-arsenal-trophy-year-by-year",
     "fallback:blind-ranking-defenders",
-    "fallback:60-seconds-10-players-names-written-backwards-african-legends-special"
+    "fallback:60-seconds-10-players-names-written-backwards-african-legends-special",
+    "fallback:the-manager-of-every-champions-league-winner",
+    "fallback:marble-penalties-nigeria-vs-ghana"
   ]
 }
