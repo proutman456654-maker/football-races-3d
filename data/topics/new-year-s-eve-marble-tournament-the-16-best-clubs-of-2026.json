@@ -1,0 +1,404 @@
+{
+ "format": "tournoi",
+ "lang": "en",
+ "title": "New Year's Eve marble tournament: the 16 best clubs of 2026",
+ "seed": "new-year-s-eve-marble-tournament-the-16-best-clubs-of-2026",
+ "hook": {
+  "small": "16 GIANTS OF 2026",
+  "big": "THE NEW YEAR'S EVE CUP",
+  "question": "WHO ENDS 2026 ON TOP?"
+ },
+ "teams": [
+  {
+   "id": "RMA",
+   "name": "REAL MADRID",
+   "flag": "club-rma",
+   "club": {
+    "pattern": "trim",
+    "colors": [
+     "#ffffff",
+     "#febe10"
+    ],
+    "code": "RMA",
+    "ink": "#1a1a4a"
+   },
+   "color": "#febe10",
+   "confetti": [
+    "#ffffff",
+    "#febe10",
+    "#00529f"
+   ]
+  },
+  {
+   "id": "B04",
+   "name": "LEVERKUSEN",
+   "flag": "club-b04",
+   "club": {
+    "pattern": "trim",
+    "colors": [
+     "#e32221",
+     "#111111"
+    ],
+    "code": "B04"
+   },
+   "color": "#e32221",
+   "confetti": [
+    "#e32221",
+    "#111111"
+   ]
+  },
+  {
+   "id": "ARS",
+   "name": "ARSENAL",
+   "flag": "club-ars",
+   "club": {
+    "pattern": "trim",
+    "colors": [
+     "#ef0107",
+     "#ffffff"
+    ],
+    "code": "ARS"
+   },
+   "color": "#ef0107",
+   "confetti": [
+    "#ef0107",
+    "#ffffff",
+    "#9c824a"
+   ]
+  },
+  {
+   "id": "JUV",
+   "name": "JUVENTUS",
+   "flag": "club-juv",
+   "club": {
+    "pattern": "stripes",
+    "colors": [
+     "#ffffff",
+     "#111111"
+    ],
+    "code": "JUV",
+    "ink": "#111111"
+   },
+   "color": "#8a8a8a",
+   "confetti": [
+    "#111111",
+    "#ffffff"
+   ]
+  },
+  {
+   "id": "BAY",
+   "name": "BAYERN",
+   "flag": "club-bay",
+   "club": {
+    "pattern": "trim",
+    "colors": [
+     "#dc052d",
+     "#ffffff"
+    ],
+    "code": "BAY"
+   },
+   "color": "#dc052d",
+   "confetti": [
+    "#dc052d",
+    "#ffffff",
+    "#0066b2"
+   ]
+  },
+  {
+   "id": "AVL",
+   "name": "ASTON VILLA",
+   "flag": "club-avl",
+   "club": {
+    "pattern": "sides",
+    "colors": [
+     "#670e36",
+     "#95bfe5"
+    ],
+    "code": "AVL"
+   },
+   "color": "#670e36",
+   "confetti": [
+    "#670e36",
+    "#95bfe5"
+   ]
+  },
+  {
+   "id": "PSG",
+   "name": "PSG",
+   "flag": "club-psg",
+   "club": {
+    "pattern": "band",
+    "colors": [
+     "#0b1f45",
+     "#da291c"
+    ],
+    "code": "PSG"
+   },
+   "color": "#0b1f45",
+   "confetti": [
+    "#0b1f45",
+    "#da291c",
+    "#ffffff"
+   ]
+  },
+  {
+   "id": "NAP",
+   "name": "NAPOLI",
+   "flag": "club-nap",
+   "club": {
+    "pattern": "trim",
+    "colors": [
+     "#12a0d7",
+     "#ffffff"
+    ],
+    "code": "NAP"
+   },
+   "color": "#12a0d7",
+   "confetti": [
+    "#12a0d7",
+    "#ffffff"
+   ]
+  },
+  {
+   "id": "MCI",
+   "name": "MAN CITY",
+   "flag": "club-mci",
+   "club": {
+    "pattern": "trim",
+    "colors": [
+     "#6cabdd",
+     "#ffffff"
+    ],
+    "code": "MCI"
+   },
+   "color": "#6cabdd",
+   "confetti": [
+    "#6cabdd",
+    "#ffffff",
+    "#1c2c5b"
+   ]
+  },
+  {
+   "id": "ATM",
+   "name": "ATLÉTICO",
+   "flag": "club-atm",
+   "club": {
+    "pattern": "stripes",
+    "colors": [
+     "#cb3524",
+     "#ffffff"
+    ],
+    "code": "ATM"
+   },
+   "color": "#cb3524",
+   "confetti": [
+    "#cb3524",
+    "#ffffff",
+    "#272e61"
+   ]
+  },
+  {
+   "id": "BAR",
+   "name": "BARCELONA",
+   "flag": "club-bar",
+   "club": {
+    "pattern": "stripes",
+    "colors": [
+     "#a50044",
+     "#004d98"
+    ],
+    "code": "BAR"
+   },
+   "color": "#a50044",
+   "confetti": [
+    "#a50044",
+    "#004d98",
+    "#edbb00"
+   ]
+  },
+  {
+   "id": "SCP",
+   "name": "SPORTING",
+   "flag": "club-scp",
+   "club": {
+    "pattern": "hoops",
+    "colors": [
+     "#008057",
+     "#ffffff"
+    ],
+    "code": "SCP"
+   },
+   "color": "#008057",
+   "confetti": [
+    "#008057",
+    "#ffffff"
+   ]
+  },
+  {
+   "id": "LIV",
+   "name": "LIVERPOOL",
+   "flag": "club-liv",
+   "club": {
+    "pattern": "trim",
+    "colors": [
+     "#a50f22",
+     "#00a398"
+    ],
+    "code": "LIV"
+   },
+   "color": "#c8102e",
+   "confetti": [
+    "#c8102e",
+    "#ffffff",
+    "#f6eb61"
+   ]
+  },
+  {
+   "id": "BVB",
+   "name": "DORTMUND",
+   "flag": "club-bvb",
+   "club": {
+    "pattern": "trim",
+    "colors": [
+     "#fde100",
+     "#111111"
+    ],
+    "code": "BVB",
+    "ink": "#111111"
+   },
+   "color": "#fde100",
+   "confetti": [
+    "#fde100",
+    "#111111"
+   ]
+  },
+  {
+   "id": "INT",
+   "name": "INTER",
+   "flag": "club-int",
+   "club": {
+    "pattern": "stripes",
+    "colors": [
+     "#0068a8",
+     "#111111"
+    ],
+    "code": "INT"
+   },
+   "color": "#0068a8",
+   "confetti": [
+    "#0068a8",
+    "#111111",
+    "#ffffff"
+   ]
+  },
+  {
+   "id": "CHE",
+   "name": "CHELSEA",
+   "flag": "club-che",
+   "club": {
+    "pattern": "trim",
+    "colors": [
+     "#034694",
+     "#ffffff"
+    ],
+    "code": "CHE"
+   },
+   "color": "#034694",
+   "confetti": [
+    "#034694",
+    "#ffffff"
+   ]
+  }
+ ],
+ "pairs": [
+  [
+   "RMA",
+   "B04"
+  ],
+  [
+   "ARS",
+   "JUV"
+  ],
+  [
+   "BAY",
+   "AVL"
+  ],
+  [
+   "PSG",
+   "NAP"
+  ],
+  [
+   "MCI",
+   "ATM"
+  ],
+  [
+   "BAR",
+   "SCP"
+  ],
+  [
+   "LIV",
+   "BVB"
+  ],
+  [
+   "INT",
+   "CHE"
+  ]
+ ],
+ "rounds": [
+  {
+   "name": "ROUND OF 16",
+   "beats": 5,
+   "win": [
+    0.95,
+    1.7
+   ]
+  },
+  {
+   "name": "QUARTER-FINALS",
+   "beats": 7,
+   "win": [
+    1.35,
+    2.6
+   ]
+  },
+  {
+   "name": "SEMI-FINALS",
+   "beats": 9,
+   "win": [
+    1.9,
+    3.5
+   ]
+  },
+  {
+   "name": "FINAL",
+   "beats": 14,
+   "win": [
+    3.0,
+    4.6
+   ]
+  }
+ ],
+ "end": {
+  "one": {
+   "big": "{W} CHAMPIONS!",
+   "small": "{W} BEAT {F} IN THE FINAL"
+  },
+  "two": {
+   "big": "WHO DID YOU PICK?",
+   "small": "COMMENT YOUR PREDICTION",
+   "tiny": "Follow for the next tournament"
+  },
+  "foot": "Physics simulation: chance decides every match."
+ },
+ "music": {
+  "file": "assets/music/sonican-epic-orchestral-music-dramatic-loop-467131.mp3",
+  "credit": "",
+  "pulse": 1.11732,
+  "phase": 0.035,
+  "hook_pulses": 3,
+  "end_pulses": 6,
+  "end_beats": 10,
+  "entry_pulse_index": 16
+ },
+ "caption": "16 of Europe's biggest clubs, one marble cup to close 2026 🎆 Who was the best club of the year? 👇\n#football #soccer #championsleague #newyearseve #marblerace"
+}

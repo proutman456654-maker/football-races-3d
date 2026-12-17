@@ -1,0 +1,131 @@
+{
+ "format": "top",
+ "lang": "en",
+ "title": "The 10 biggest transfers in history",
+ "unit": "€ MILLION",
+ "club": {
+  "name": "TRANSFERS",
+  "pattern": "band",
+  "colors": [
+   "#0b1f3a",
+   "#ffffff",
+   "#f2c23a"
+  ]
+ },
+ "hook": {
+  "small": "THE 10 BIGGEST FEES",
+  "big": "IN FOOTBALL HISTORY",
+  "question": "WHO'S NO. 1?"
+ },
+ "items": [
+  {
+   "rank": 10,
+   "name": "FERNÁNDEZ",
+   "full": "Enzo Fernández",
+   "value": 121,
+   "years": "2023 · Benfica to Chelsea",
+   "country": "Argentina",
+   "note": "HE'S IN THIS TOP 10 TWICE"
+  },
+  {
+   "rank": 9,
+   "name": "BARCOLA",
+   "full": "Bradley Barcola",
+   "value": 125,
+   "years": "2026 · PSG to Liverpool",
+   "country": "France"
+  },
+  {
+   "rank": 8,
+   "name": "DIOMANDE",
+   "full": "Yan Diomande",
+   "value": 125,
+   "years": "2026 · RB Leipzig to Real Madrid",
+   "country": "Ivory Coast",
+   "note": "LEVEL WITH BARCOLA ON €125M"
+  },
+  {
+   "rank": 7,
+   "name": "FÉLIX",
+   "full": "João Félix",
+   "value": 126,
+   "years": "2019 · Benfica to Atlético",
+   "country": "Portugal"
+  },
+  {
+   "rank": 6,
+   "name": "ANDERSON",
+   "full": "Elliot Anderson",
+   "value": 135.5,
+   "years": "2026 · Nott'm Forest to Man City",
+   "country": "England"
+  },
+  {
+   "rank": 5,
+   "name": "ROGERS",
+   "full": "Morgan Rogers",
+   "value": 137.3,
+   "years": "2026 · Aston Villa to Chelsea",
+   "country": "England",
+   "note": "RECORD FOR A BRITISH PLAYER"
+  },
+  {
+   "rank": 4,
+   "name": "ISAK",
+   "full": "Alexander Isak",
+   "value": 144.5,
+   "years": "2025 · Newcastle to Liverpool",
+   "country": "Sweden",
+   "note": "£125M, A BRITISH RECORD IN 2025"
+  },
+  {
+   "rank": 3,
+   "name": "FERNÁNDEZ",
+   "full": "Enzo Fernández",
+   "value": 145.8,
+   "years": "2026 · Chelsea to Man City",
+   "country": "Argentina",
+   "note": "JOINT BRITISH RECORD: £125M"
+  },
+  {
+   "rank": 2,
+   "name": "MBAPPÉ",
+   "full": "Kylian Mbappé",
+   "value": 180,
+   "years": "2017 · Monaco to PSG",
+   "country": "France"
+  },
+  {
+   "rank": 1,
+   "name": "NEYMAR",
+   "full": "Neymar",
+   "value": 222,
+   "years": "2017 · Barcelona to PSG",
+   "country": "Brazil",
+   "note": "STILL THE WORLD RECORD"
+  }
+ ],
+ "end": {
+  "one": {
+   "big": "NEYMAR: €222M",
+   "small": "THE BIGGEST TRANSFER EVER"
+  },
+  "two": {
+   "big": "WHO WILL BREAK THE RECORD?",
+   "small": "COMMENT THEIR NAME",
+   "tiny": "Follow for the next top 10"
+  },
+  "foot": "Source: Wikipedia, fees in € million, as of 17 December 2026."
+ },
+ "music": {
+  "file": "assets/music/the_mountain-epic-508009.mp3",
+  "credit": "",
+  "pulse": 1.17647,
+  "phase": 0.455,
+  "hook_pulses": 3,
+  "end_pulses": 6,
+  "end_beats": 10,
+  "entry_pulse_index": 15
+ },
+ "caption": "The 10 biggest transfer fees ever 💰 Neymar, Mbappé, Isak… who will break the record next? 👇\n#football #soccer #transfers #premierleague #neymar"
+}
