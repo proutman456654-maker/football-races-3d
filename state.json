@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "6b000b9158d9a258621b8e84",
-      "lang": "en",
-      "topic": "usa-vs-mexico-every-match-decade-by-decade",
-      "title": "USA vs Mexico: every match, decade by decade",
-      "when": "2026-11-20T21:28",
-      "slot": "2026-11-20T21:00"
-    },
-    {
-      "id": "6b00163f6d8c8c2e55d58095",
-      "lang": "en",
-      "topic": "every-women-s-euros-winner-year-by-year",
-      "title": "Every Women's Euros winner, year by year",
-      "when": "2026-11-21T02:35",
-      "slot": "2026-11-21T02:00"
-    },
-    {
       "id": "6b0158e93c8d9d6ba7479962",
       "lang": "en",
       "topic": "marble-tournament-the-16-biggest-italian-clubs",
@@ -479,6 +463,22 @@
       "title": "Marble Cup (20 Dec): 16 nations, one winner",
       "when": "2026-12-20T02:28",
       "slot": "2026-12-20T02:00"
+    },
+    {
+      "id": "6b27a55a57cf35aeeb30199e",
+      "lang": "en",
+      "topic": "fallback:draft-bundesliga-players-only",
+      "title": "Marble Cup (20 Dec): 16 nations, one winner",
+      "when": "2026-12-20T21:33",
+      "slot": "2026-12-20T21:00"
+    },
+    {
+      "id": "6b27a9e4ef3aee115aa162b4",
+      "lang": "en",
+      "topic": "the-marble-league-season-1-matchday-6",
+      "title": "The Marble League, season 1: matchday 6",
+      "when": "2026-12-21T01:36",
+      "slot": "2026-12-21T02:00"
     }
   ],
   "en": [
@@ -565,6 +565,8 @@
     "fallback:every-uefa-super-cup-winner-year-by-year",
     "fallback:60-seconds-name-the-last-10-la-liga-champions",
     "morocco-vs-egypt-every-match-decade-by-decade",
-    "fallback:marble-tournament-16-former-manchester-united-players"
+    "fallback:marble-tournament-16-former-manchester-united-players",
+    "fallback:draft-bundesliga-players-only",
+    "the-marble-league-season-1-matchday-6"
   ]
 }
