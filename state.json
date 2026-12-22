@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "6b02ac62a7dddc5af46b756a",
-      "lang": "en",
-      "topic": "every-wsl-champion-year-by-year",
-      "title": "Every WSL champion, year by year",
-      "when": "2026-11-22T21:31",
-      "slot": "2026-11-22T21:00"
-    },
-    {
-      "id": "6b02b175a7dddc5af46b7d4b",
-      "lang": "en",
-      "topic": "the-marble-league-season-1-matchday-2",
-      "title": "The Marble League, season 1: matchday 2",
-      "when": "2026-11-23T02:28",
-      "slot": "2026-11-23T02:00"
-    },
-    {
       "id": "6b0402db1977c69582cd7596",
       "lang": "en",
       "topic": "fallback:every-nwsl-champion-year-by-year",
@@ -479,6 +463,22 @@
       "title": "Marble Cup (22 Dec): 16 nations, one winner",
       "when": "2026-12-22T02:18",
       "slot": "2026-12-22T02:00"
+    },
+    {
+      "id": "6b29e3fd31c6287df315ab5b",
+      "lang": "en",
+      "topic": "fallback:draft-build-a-team-with-1-000-goals",
+      "title": "Marble Cup (22 Dec): 16 nations, one winner",
+      "when": "2026-12-22T21:34",
+      "slot": "2026-12-22T21:00"
+    },
+    {
+      "id": "6b29ec24d508b79e11e328d5",
+      "lang": "en",
+      "topic": "fallback:every-real-madrid-trophy-year-by-year",
+      "title": "Marble Cup (23 Dec): 16 nations, one winner",
+      "when": "2026-12-23T02:18",
+      "slot": "2026-12-23T02:00"
     }
   ],
   "en": [
@@ -569,6 +569,8 @@
     "fallback:draft-bundesliga-players-only",
     "the-marble-league-season-1-matchday-6",
     "fallback:guess-the-xi-liverpool-2020",
-    "fallback:the-legendary-match-argentina-vs-france-2022-the-greatest-final"
+    "fallback:the-legendary-match-argentina-vs-france-2022-the-greatest-final",
+    "fallback:draft-build-a-team-with-1-000-goals",
+    "fallback:every-real-madrid-trophy-year-by-year"
   ]
 }
