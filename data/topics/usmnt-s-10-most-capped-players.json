@@ -1,0 +1,129 @@
+{
+ "format": "top",
+ "lang": "en",
+ "title": "USMNT's 10 most-capped players",
+ "unit": "CAPS",
+ "club": {
+  "name": "USA",
+  "pattern": "plain",
+  "colors": [
+   "#f4f4f2",
+   "#0a2240",
+   "#bf0d3e"
+  ]
+ },
+ "hook": {
+  "small": "THE 10 MOST-CAPPED PLAYERS",
+  "big": "IN USMNT HISTORY",
+  "question": "WHO'S NO. 1?"
+ },
+ "items": [
+  {
+   "rank": 10,
+   "name": "REYNA",
+   "full": "Claudio Reyna",
+   "value": 112,
+   "years": "1994–2006",
+   "country": "United States"
+  },
+  {
+   "rank": 9,
+   "name": "ALTIDORE",
+   "full": "Jozy Altidore",
+   "value": 115,
+   "years": "2007–2019",
+   "country": "United States",
+   "note": "42 GOALS FOR THE USA"
+  },
+  {
+   "rank": 8,
+   "name": "HOWARD",
+   "full": "Tim Howard",
+   "value": 121,
+   "years": "2002–2017",
+   "country": "United States"
+  },
+  {
+   "rank": 7,
+   "name": "BEASLEY",
+   "full": "DaMarcus Beasley",
+   "value": 126,
+   "years": "2001–2017",
+   "country": "United States"
+  },
+  {
+   "rank": 6,
+   "name": "BALBOA",
+   "full": "Marcelo Balboa",
+   "value": 127,
+   "years": "1988–2000",
+   "country": "United States"
+  },
+  {
+   "rank": 5,
+   "name": "AGOOS",
+   "full": "Jeff Agoos",
+   "value": 134,
+   "years": "1988–2003",
+   "country": "United States"
+  },
+  {
+   "rank": 4,
+   "name": "DEMPSEY",
+   "full": "Clint Dempsey",
+   "value": 141,
+   "years": "2004–2017",
+   "country": "United States",
+   "note": "57 GOALS, JOINT RECORD"
+  },
+  {
+   "rank": 3,
+   "name": "BRADLEY",
+   "full": "Michael Bradley",
+   "value": 151,
+   "years": "2006–2019",
+   "country": "United States"
+  },
+  {
+   "rank": 2,
+   "name": "DONOVAN",
+   "full": "Landon Donovan",
+   "value": 157,
+   "years": "2000–2014",
+   "country": "United States",
+   "note": "157 CAPS AND 57 GOALS"
+  },
+  {
+   "rank": 1,
+   "name": "JONES",
+   "full": "Cobi Jones",
+   "value": 164,
+   "years": "1992–2004",
+   "country": "United States",
+   "note": "THE ALL-TIME RECORD"
+  }
+ ],
+ "end": {
+  "one": {
+   "big": "COBI JONES: 164 CAPS",
+   "small": "THE USMNT RECORD SINCE 2004"
+  },
+  "two": {
+   "big": "WHO WILL BREAK THE RECORD?",
+   "small": "COMMENT THEIR NAME",
+   "tiny": "Follow for the next top 10"
+  },
+  "foot": "Source: Wikipedia, U.S. Soccer, men's team, as of 24 December 2026."
+ },
+ "music": {
+  "file": "assets/music/the_mountain-epic-508009.mp3",
+  "credit": "",
+  "pulse": 1.17647,
+  "phase": 0.455,
+  "hook_pulses": 3,
+  "end_pulses": 6,
+  "end_beats": 10,
+  "entry_pulse_index": 15
+ },
+ "caption": "The 10 most-capped players in USMNT history 🇺🇸 Jones, Donovan, Bradley, Dempsey… will anyone ever beat 164? 👇\n#usmnt #usa #soccer #football #worldcup"
+}
