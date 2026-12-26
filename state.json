@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "6b07f94a8f50dd6b8eda4683",
-      "lang": "en",
-      "topic": "fallback:the-10-all-time-top-scorers-at-afcon",
-      "title": "Marble Cup (26 Nov): 16 nations, one winner",
-      "when": "2026-11-26T20:38",
-      "slot": "2026-11-26T21:00"
-    },
-    {
-      "id": "6b08031e175f41dd523e5542",
-      "lang": "en",
-      "topic": "fallback:thanksgiving-marble-tournament-16-nations-of-the-americas",
-      "title": "Marble Cup (27 Nov): 16 nations, one winner",
-      "when": "2026-11-27T01:53",
-      "slot": "2026-11-27T02:00"
-    },
-    {
       "id": "6b09478af3a21ce77a26bdce",
       "lang": "en",
       "topic": "manchester-city-vs-manchester-united-every-manchester-derby-decade-by-",
@@ -479,6 +463,22 @@
       "title": "Marble Cup (26 Dec): 16 nations, one winner",
       "when": "2026-12-26T01:27",
       "slot": "2026-12-26T02:00"
+    },
+    {
+      "id": "6b2fd17c360e9573ec3352fa",
+      "lang": "en",
+      "topic": "fallback:boxing-day-marble-tournament-16-premier-league-legends",
+      "title": "Marble Cup (26 Dec): 16 nations, one winner",
+      "when": "2026-12-26T20:29",
+      "slot": "2026-12-26T21:00"
+    },
+    {
+      "id": "6b2fd86f6420bfd2bb658339",
+      "lang": "en",
+      "topic": "fallback:galatasaray-vs-fenerbahce-the-race-for-trophies",
+      "title": "Marble Cup (27 Dec): 16 nations, one winner",
+      "when": "2026-12-27T01:34",
+      "slot": "2026-12-27T02:00"
     }
   ],
   "en": [
@@ -577,6 +577,8 @@
     "fallback:every-liga-mx-champion-year-by-year",
     "fallback:christmas-marble-tournament-16-all-time-legends",
     "fallback:60-seconds-name-6-players-whose-surname-starts-with-m",
-    "fallback:marble-penalties-croatia-vs-brazil"
+    "fallback:marble-penalties-croatia-vs-brazil",
+    "fallback:boxing-day-marble-tournament-16-premier-league-legends",
+    "fallback:galatasaray-vs-fenerbahce-the-race-for-trophies"
   ]
 }
