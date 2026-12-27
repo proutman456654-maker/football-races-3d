@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "6b09478af3a21ce77a26bdce",
-      "lang": "en",
-      "topic": "manchester-city-vs-manchester-united-every-manchester-derby-decade-by-",
-      "title": "Manchester City vs Manchester United: every Manchester derby, decade by decade",
-      "when": "2026-11-27T21:19",
-      "slot": "2026-11-27T21:00"
-    },
-    {
-      "id": "6b094d934f08e3fe85bfe89f",
-      "lang": "en",
-      "topic": "marble-tournament-the-16-biggest-asian-clubs",
-      "title": "Marble tournament: the 16 biggest Asian clubs",
-      "when": "2026-11-28T02:10",
-      "slot": "2026-11-28T02:00"
-    },
-    {
       "id": "6b0a96d76b7997d56b179051",
       "lang": "en",
       "topic": "fallback:flamengo-s-10-all-time-top-scorers",
@@ -479,6 +463,22 @@
       "title": "Marble Cup (27 Dec): 16 nations, one winner",
       "when": "2026-12-27T01:34",
       "slot": "2026-12-27T02:00"
+    },
+    {
+      "id": "6b307a5319c0ebb0f636fa85",
+      "lang": "en",
+      "topic": "fallback:draft-chelsea-s-all-time-xi",
+      "title": "Marble Cup (27 Dec): 16 nations, one winner",
+      "when": "2026-12-27T21:08",
+      "slot": "2026-12-27T21:00"
+    },
+    {
+      "id": "6b3080b34a3288c6b03ac44c",
+      "lang": "en",
+      "topic": "the-marble-league-season-1-matchday-7",
+      "title": "The Marble League, season 1: matchday 7",
+      "when": "2026-12-28T01:30",
+      "slot": "2026-12-28T02:00"
     }
   ],
   "en": [
@@ -579,6 +579,8 @@
     "fallback:60-seconds-name-6-players-whose-surname-starts-with-m",
     "fallback:marble-penalties-croatia-vs-brazil",
     "fallback:boxing-day-marble-tournament-16-premier-league-legends",
-    "fallback:galatasaray-vs-fenerbahce-the-race-for-trophies"
+    "fallback:galatasaray-vs-fenerbahce-the-race-for-trophies",
+    "fallback:draft-chelsea-s-all-time-xi",
+    "the-marble-league-season-1-matchday-7"
   ]
 }
