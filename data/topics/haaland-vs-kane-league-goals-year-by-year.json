@@ -1,0 +1,389 @@
+{
+ "format": "duel",
+ "lang": "en",
+ "title": "Haaland vs Kane: league goals, year by year",
+ "k": 0.12,
+ "hook": {
+  "small": "LEAGUE GOALS, YEAR BY YEAR",
+  "big": "HAALAND VS KANE",
+  "question": "WHO'S THE BETTER STRIKER?"
+ },
+ "sides": [
+  {
+   "id": "HAA",
+   "name": "HAALAND",
+   "flag": "no",
+   "color": "#ba0c2f",
+   "confetti": [
+    "#ba0c2f",
+    "#ffffff",
+    "#00205b"
+   ]
+  },
+  {
+   "id": "KAN",
+   "name": "KANE",
+   "flag": "gb-eng",
+   "color": "#132257",
+   "confetti": [
+    "#ffffff",
+    "#132257",
+    "#cf142b"
+   ]
+  }
+ ],
+ "clubs": {
+  "MOL": {
+   "name": "Molde",
+   "pattern": "trim",
+   "colors": [
+    "#0055a4",
+    "#ffffff"
+   ]
+  },
+  "SAL": {
+   "name": "Salzburg",
+   "pattern": "trim",
+   "colors": [
+    "#f4f4f2",
+    "#d71920"
+   ]
+  },
+  "BVB": {
+   "name": "Dortmund",
+   "pattern": "trim",
+   "colors": [
+    "#fde100",
+    "#111111"
+   ]
+  },
+  "MCI": {
+   "name": "Man City",
+   "pattern": "trim",
+   "colors": [
+    "#6cabdd",
+    "#ffffff"
+   ]
+  },
+  "LEY": {
+   "name": "Leyton Orient",
+   "pattern": "trim",
+   "colors": [
+    "#d71920",
+    "#ffffff"
+   ]
+  },
+  "MIL": {
+   "name": "Millwall",
+   "pattern": "trim",
+   "colors": [
+    "#001d5e",
+    "#ffffff"
+   ]
+  },
+  "LEI": {
+   "name": "Leicester",
+   "pattern": "trim",
+   "colors": [
+    "#003090",
+    "#fdbe11"
+   ]
+  },
+  "TOT": {
+   "name": "Tottenham",
+   "pattern": "trim",
+   "colors": [
+    "#f4f4f2",
+    "#132257"
+   ]
+  },
+  "BAY": {
+   "name": "Bayern",
+   "pattern": "trim",
+   "colors": [
+    "#dc052d",
+    "#ffffff"
+   ]
+  }
+ },
+ "steps": [
+  {
+   "year": 2011,
+   "p": 3,
+   "a": [],
+   "b": [
+    [
+     "LEY",
+     5
+    ]
+   ],
+   "note": "KANE'S FIRST LEAGUE GOALS, ON LOAN"
+  },
+  {
+   "year": 2012,
+   "p": 2,
+   "a": [],
+   "b": [
+    [
+     "MIL",
+     7
+    ]
+   ]
+  },
+  {
+   "year": 2013,
+   "p": 2,
+   "a": [],
+   "b": [
+    [
+     "LEI",
+     2
+    ]
+   ]
+  },
+  {
+   "year": 2014,
+   "p": 2,
+   "a": [],
+   "b": [
+    [
+     "TOT",
+     3
+    ]
+   ]
+  },
+  {
+   "year": 2015,
+   "p": 3,
+   "a": [],
+   "b": [
+    [
+     "TOT",
+     21
+    ]
+   ],
+   "note": "21 GOALS: KANE'S BREAKOUT"
+  },
+  {
+   "year": 2016,
+   "p": 3,
+   "a": [],
+   "b": [
+    [
+     "TOT",
+     25
+    ]
+   ]
+  },
+  {
+   "year": 2017,
+   "p": 3,
+   "a": [
+    [
+     "MOL",
+     2
+    ]
+   ],
+   "b": [
+    [
+     "TOT",
+     29
+    ]
+   ],
+   "note": "HAALAND OFF THE MARK AT MOLDE"
+  },
+  {
+   "year": 2018,
+   "p": 2,
+   "a": [
+    [
+     "MOL",
+     12
+    ]
+   ],
+   "b": [
+    [
+     "TOT",
+     30
+    ]
+   ]
+  },
+  {
+   "year": 2019,
+   "p": 3,
+   "a": [
+    [
+     "SAL",
+     1
+    ]
+   ],
+   "b": [
+    [
+     "TOT",
+     17
+    ]
+   ]
+  },
+  {
+   "year": 2020,
+   "p": 3,
+   "a": [
+    [
+     "SAL",
+     16
+    ],
+    [
+     "BVB",
+     13
+    ]
+   ],
+   "b": [
+    [
+     "TOT",
+     18
+    ]
+   ],
+   "note": "HAALAND: 29 IN TWO LEAGUES"
+  },
+  {
+   "year": 2021,
+   "p": 3,
+   "a": [
+    [
+     "BVB",
+     27
+    ]
+   ],
+   "b": [
+    [
+     "TOT",
+     23
+    ]
+   ]
+  },
+  {
+   "year": 2022,
+   "p": 2,
+   "a": [
+    [
+     "BVB",
+     22
+    ]
+   ],
+   "b": [
+    [
+     "TOT",
+     17
+    ]
+   ]
+  },
+  {
+   "year": 2023,
+   "p": 4,
+   "a": [
+    [
+     "MCI",
+     36
+    ]
+   ],
+   "b": [
+    [
+     "TOT",
+     30
+    ]
+   ],
+   "note": "36 GOALS: A PREMIER LEAGUE RECORD",
+   "big": true
+  },
+  {
+   "year": 2024,
+   "p": 4,
+   "a": [
+    [
+     "MCI",
+     27
+    ]
+   ],
+   "b": [
+    [
+     "BAY",
+     36
+    ]
+   ],
+   "note": "36 IN KANE'S FIRST BUNDESLIGA SEASON",
+   "big": true
+  },
+  {
+   "year": 2025,
+   "p": 3,
+   "a": [
+    [
+     "MCI",
+     22
+    ]
+   ],
+   "b": [
+    [
+     "BAY",
+     26
+    ]
+   ]
+  },
+  {
+   "year": 2026,
+   "p": 2,
+   "a": [
+    [
+     "MCI",
+     27
+    ]
+   ],
+   "b": [
+    [
+     "BAY",
+     36
+    ]
+   ]
+  },
+  {
+   "year": 2027,
+   "p": 3,
+   "a": [
+    [
+     "MCI",
+     16
+    ]
+   ],
+   "b": [
+    [
+     "BAY",
+     4
+    ]
+   ],
+   "note": "SEASON IN PROGRESS"
+  }
+ ],
+ "end": {
+  "one": {
+   "big": "KANE 329, HAALAND 221",
+   "small": "BUT HAALAND IS 7 YEARS YOUNGER"
+  },
+  "two": {
+   "big": "WHO ENDS WITH MORE?",
+   "small": "COMMENT HAALAND OR KANE",
+   "tiny": "Follow for the next duel"
+  },
+  "foot": "Source: Wikipedia, as of 28 December 2026. First-team league goals only. A season counts in the year it ends."
+ },
+ "music": {
+  "file": "assets/music/sonican-epic-orchestral-music-dramatic-loop-467131.mp3",
+  "credit": "",
+  "pulse": 1.11732,
+  "phase": 0.035,
+  "hook_pulses": 3,
+  "end_pulses": 6,
+  "end_beats": 10,
+  "entry_pulse_index": 16
+ },
+ "caption": "Haaland vs Kane: every league goal, year by year ⚽ Can Haaland catch Kane before he retires? Comment your pick 👇\n#haaland #harrykane #premierleague #bundesliga #football"
+}

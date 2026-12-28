@@ -1,0 +1,410 @@
+{
+ "format": "tournoi",
+ "lang": "en",
+ "title": "Marble tournament: 16 iconic stadiums",
+ "seed": "marble-tournament-16-iconic-stadiums",
+ "hook": {
+  "small": "16 LEGENDARY GROUNDS",
+  "big": "THE STADIUM CUP",
+  "question": "WHICH ONE WINS?"
+ },
+ "teams": [
+  {
+   "id": "WEM",
+   "name": "WEMBLEY",
+   "flag": "club-wem",
+   "club": {
+    "pattern": "plain",
+    "colors": [
+     "#ffffff",
+     "#cf142b"
+    ],
+    "code": "WEM"
+   },
+   "color": "#cf142b",
+   "confetti": [
+    "#ffffff",
+    "#cf142b",
+    "#cf142b"
+   ]
+  },
+  {
+   "id": "OLD",
+   "name": "OLD TRAFFORD",
+   "flag": "club-old",
+   "club": {
+    "pattern": "trim",
+    "colors": [
+     "#d3121b",
+     "#111111"
+    ],
+    "code": "OLD"
+   },
+   "color": "#d3121b",
+   "confetti": [
+    "#d3121b",
+    "#111111",
+    "#111111"
+   ]
+  },
+  {
+   "id": "ANF",
+   "name": "ANFIELD",
+   "flag": "club-anf",
+   "club": {
+    "pattern": "trim",
+    "colors": [
+     "#c8102e",
+     "#ffffff"
+    ],
+    "code": "ANF"
+   },
+   "color": "#c8102e",
+   "confetti": [
+    "#c8102e",
+    "#ffffff",
+    "#f6eb61"
+   ]
+  },
+  {
+   "id": "CNO",
+   "name": "CAMP NOU",
+   "flag": "club-cno",
+   "club": {
+    "pattern": "stripes",
+    "colors": [
+     "#a50044",
+     "#004d98"
+    ],
+    "code": "CNO"
+   },
+   "color": "#a50044",
+   "confetti": [
+    "#a50044",
+    "#004d98",
+    "#edbb00"
+   ]
+  },
+  {
+   "id": "BER",
+   "name": "BERNABÉU",
+   "flag": "club-ber",
+   "club": {
+    "pattern": "trim",
+    "colors": [
+     "#f4f4f2",
+     "#c9a227"
+    ],
+    "code": "BER"
+   },
+   "color": "#c9a227",
+   "confetti": [
+    "#f4f4f2",
+    "#c9a227",
+    "#00529f"
+   ]
+  },
+  {
+   "id": "SIR",
+   "name": "SAN SIRO",
+   "flag": "club-sir",
+   "club": {
+    "pattern": "halves",
+    "colors": [
+     "#fb090b",
+     "#0068a8"
+    ],
+    "code": "SIR"
+   },
+   "color": "#fb090b",
+   "confetti": [
+    "#fb090b",
+    "#0068a8",
+    "#111111"
+   ]
+  },
+  {
+   "id": "WES",
+   "name": "SIGNAL IDUNA PARK",
+   "flag": "club-wes",
+   "club": {
+    "pattern": "trim",
+    "colors": [
+     "#fde100",
+     "#111111"
+    ],
+    "code": "WES"
+   },
+   "color": "#fde100",
+   "confetti": [
+    "#fde100",
+    "#111111",
+    "#ffffff"
+   ]
+  },
+  {
+   "id": "ALL",
+   "name": "ALLIANZ ARENA",
+   "flag": "club-all",
+   "club": {
+    "pattern": "trim",
+    "colors": [
+     "#dc052d",
+     "#ffffff"
+    ],
+    "code": "ALL"
+   },
+   "color": "#dc052d",
+   "confetti": [
+    "#dc052d",
+    "#ffffff",
+    "#0066b2"
+   ]
+  },
+  {
+   "id": "MAR",
+   "name": "MARACANÃ",
+   "flag": "club-mar",
+   "club": {
+    "pattern": "trim",
+    "colors": [
+     "#ffdf00",
+     "#009b3a"
+    ],
+    "code": "MAR"
+   },
+   "color": "#ffdf00",
+   "confetti": [
+    "#ffdf00",
+    "#009b3a",
+    "#002776"
+   ]
+  },
+  {
+   "id": "AZT",
+   "name": "ESTADIO AZTECA",
+   "flag": "club-azt",
+   "club": {
+    "pattern": "band",
+    "colors": [
+     "#006847",
+     "#ffffff",
+     "#ce1126"
+    ],
+    "code": "AZT"
+   },
+   "color": "#006847",
+   "confetti": [
+    "#006847",
+    "#ffffff",
+    "#ce1126"
+   ]
+  },
+  {
+   "id": "BOM",
+   "name": "LA BOMBONERA",
+   "flag": "club-bom",
+   "club": {
+    "pattern": "band",
+    "colors": [
+     "#0a2a6b",
+     "#f3b229",
+     "#0a2a6b"
+    ],
+    "code": "BOM"
+   },
+   "color": "#0a2a6b",
+   "confetti": [
+    "#0a2a6b",
+    "#f3b229",
+    "#ffffff"
+   ]
+  },
+  {
+   "id": "CEL",
+   "name": "CELTIC PARK",
+   "flag": "club-cel",
+   "club": {
+    "pattern": "hoops",
+    "colors": [
+     "#018749",
+     "#ffffff"
+    ],
+    "code": "CEL"
+   },
+   "color": "#018749",
+   "confetti": [
+    "#018749",
+    "#ffffff",
+    "#111111"
+   ]
+  },
+  {
+   "id": "STJ",
+   "name": "ST JAMES' PARK",
+   "flag": "club-stj",
+   "club": {
+    "pattern": "stripes",
+    "colors": [
+     "#151515",
+     "#f2f2f2"
+    ],
+    "code": "STJ"
+   },
+   "color": "#151515",
+   "confetti": [
+    "#151515",
+    "#f2f2f2",
+    "#41b6e6"
+   ]
+  },
+  {
+   "id": "IBR",
+   "name": "IBROX",
+   "flag": "club-ibr",
+   "club": {
+    "pattern": "trim",
+    "colors": [
+     "#1b458f",
+     "#ffffff"
+    ],
+    "code": "IBR"
+   },
+   "color": "#1b458f",
+   "confetti": [
+    "#1b458f",
+    "#ffffff",
+    "#d71920"
+   ]
+  },
+  {
+   "id": "STB",
+   "name": "STAMFORD BRIDGE",
+   "flag": "club-stb",
+   "club": {
+    "pattern": "trim",
+    "colors": [
+     "#034694",
+     "#ffffff"
+    ],
+    "code": "STB"
+   },
+   "color": "#034694",
+   "confetti": [
+    "#034694",
+    "#ffffff",
+    "#dba111"
+   ]
+  },
+  {
+   "id": "VEL",
+   "name": "VÉLODROME",
+   "flag": "club-vel",
+   "club": {
+    "pattern": "trim",
+    "colors": [
+     "#f4f4f2",
+     "#2faee0"
+    ],
+    "code": "VEL"
+   },
+   "color": "#2faee0",
+   "confetti": [
+    "#f4f4f2",
+    "#2faee0",
+    "#2faee0"
+   ]
+  }
+ ],
+ "pairs": [
+  [
+   "WEM",
+   "MAR"
+  ],
+  [
+   "OLD",
+   "ANF"
+  ],
+  [
+   "CNO",
+   "BER"
+  ],
+  [
+   "SIR",
+   "ALL"
+  ],
+  [
+   "WES",
+   "CEL"
+  ],
+  [
+   "BOM",
+   "AZT"
+  ],
+  [
+   "STJ",
+   "IBR"
+  ],
+  [
+   "STB",
+   "VEL"
+  ]
+ ],
+ "rounds": [
+  {
+   "name": "ROUND OF 16",
+   "beats": 5,
+   "win": [
+    0.95,
+    1.7
+   ]
+  },
+  {
+   "name": "QUARTER-FINALS",
+   "beats": 7,
+   "win": [
+    1.35,
+    2.6
+   ]
+  },
+  {
+   "name": "SEMI-FINALS",
+   "beats": 9,
+   "win": [
+    1.9,
+    3.5
+   ]
+  },
+  {
+   "name": "FINAL",
+   "beats": 14,
+   "win": [
+    3.0,
+    4.6
+   ]
+  }
+ ],
+ "end": {
+  "one": {
+   "big": "{W} CHAMPIONS!",
+   "small": "{W} BEAT {F} IN THE FINAL"
+  },
+  "two": {
+   "big": "WHO DID YOU PICK?",
+   "small": "COMMENT YOUR PREDICTION",
+   "tiny": "Follow for the next tournament"
+  },
+  "foot": "Physics simulation: chance decides every match, no real data."
+ },
+ "music": {
+  "file": "assets/music/the_mountain-epic-508009.mp3",
+  "credit": "",
+  "pulse": 1.17647,
+  "phase": 0.455,
+  "hook_pulses": 3,
+  "end_pulses": 6,
+  "end_beats": 10,
+  "entry_pulse_index": 15
+ },
+ "caption": "Wembley, Old Trafford, Anfield, the Camp Nou, the Maracanã... 16 iconic stadiums, one marble champion. Which ground is your favourite? 👇\n#football #soccer #stadium #marblerace #premierleague"
+}
