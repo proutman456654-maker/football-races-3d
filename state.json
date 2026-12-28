@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "6b0a96d76b7997d56b179051",
-      "lang": "en",
-      "topic": "fallback:flamengo-s-10-all-time-top-scorers",
-      "title": "Marble Cup (28 Nov): 16 nations, one winner",
-      "when": "2026-11-28T21:00",
-      "slot": "2026-11-28T21:00"
-    },
-    {
-      "id": "6b0a9e8faa27efed32f6215e",
-      "lang": "en",
-      "topic": "france-vs-italy-every-match-decade-by-decade",
-      "title": "France vs Italy: every match, decade by decade",
-      "when": "2026-11-29T02:32",
-      "slot": "2026-11-29T02:00"
-    },
-    {
       "id": "6b0be79af9cf5c1791d26b64",
       "lang": "en",
       "topic": "fallback:blind-ranking-expert-mode-dutch-players",
@@ -479,6 +463,22 @@
       "title": "The Marble League, season 1: matchday 7",
       "when": "2026-12-28T01:30",
       "slot": "2026-12-28T02:00"
+    },
+    {
+      "id": "6b31ce1549662d27f16ddf27",
+      "lang": "en",
+      "topic": "fallback:guess-the-xi-uruguay-1950",
+      "title": "Marble Cup (28 Dec): 16 nations, one winner",
+      "when": "2026-12-28T21:12",
+      "slot": "2026-12-28T21:00"
+    },
+    {
+      "id": "6b31d759bf38bcc43b22c695",
+      "lang": "en",
+      "topic": "fallback:draft-ireland-s-all-time-xi",
+      "title": "Marble Cup (29 Dec): 16 nations, one winner",
+      "when": "2026-12-29T02:09",
+      "slot": "2026-12-29T02:00"
     }
   ],
   "en": [
@@ -581,6 +581,8 @@
     "fallback:boxing-day-marble-tournament-16-premier-league-legends",
     "fallback:galatasaray-vs-fenerbahce-the-race-for-trophies",
     "fallback:draft-chelsea-s-all-time-xi",
-    "the-marble-league-season-1-matchday-7"
+    "the-marble-league-season-1-matchday-7",
+    "fallback:guess-the-xi-uruguay-1950",
+    "fallback:draft-ireland-s-all-time-xi"
   ]
 }
