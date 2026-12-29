@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "6b0be79af9cf5c1791d26b64",
-      "lang": "en",
-      "topic": "fallback:blind-ranking-expert-mode-dutch-players",
-      "title": "Marble Cup (29 Nov): 16 nations, one winner",
-      "when": "2026-11-29T20:55",
-      "slot": "2026-11-29T21:00"
-    },
-    {
-      "id": "6b0bee03b56e873bf23dc99f",
-      "lang": "en",
-      "topic": "the-marble-league-season-1-matchday-3",
-      "title": "The Marble League, season 1: matchday 3",
-      "when": "2026-11-30T02:20",
-      "slot": "2026-11-30T02:00"
-    },
-    {
       "id": "6b0d41cac3e97851bef221b0",
       "lang": "en",
       "topic": "fallback:arsenal-vs-tottenham-the-race-for-trophies",
@@ -479,6 +463,22 @@
       "title": "Marble Cup (29 Dec): 16 nations, one winner",
       "when": "2026-12-29T02:09",
       "slot": "2026-12-29T02:00"
+    },
+    {
+      "id": "6b32f51f7d702959ce21fd22",
+      "lang": "en",
+      "topic": "fallback:every-rangers-trophy-year-by-year",
+      "title": "Marble Cup (29 Dec): 16 nations, one winner",
+      "when": "2026-12-29T21:31",
+      "slot": "2026-12-29T21:00"
+    },
+    {
+      "id": "6b32fe713b87e93111af0738",
+      "lang": "en",
+      "topic": "fallback:guess-the-xi-south-korea-2002",
+      "title": "Marble Cup (30 Dec): 16 nations, one winner",
+      "when": "2026-12-30T02:15",
+      "slot": "2026-12-30T02:00"
     }
   ],
   "en": [
@@ -583,6 +583,8 @@
     "fallback:draft-chelsea-s-all-time-xi",
     "the-marble-league-season-1-matchday-7",
     "fallback:guess-the-xi-uruguay-1950",
-    "fallback:draft-ireland-s-all-time-xi"
+    "fallback:draft-ireland-s-all-time-xi",
+    "fallback:every-rangers-trophy-year-by-year",
+    "fallback:guess-the-xi-south-korea-2002"
   ]
 }
