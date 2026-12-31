@@ -1,0 +1,135 @@
+{
+ "format": "top",
+ "lang": "en",
+ "title": "The 10 biggest wins in World Cup history",
+ "unit": "GOALS CLEAR",
+ "club": {
+  "name": "WORLD CUP",
+  "pattern": "band",
+  "colors": [
+   "#7a1f2b",
+   "#f2c23a",
+   "#ffffff"
+  ]
+ },
+ "hook": {
+  "small": "THE 10 BIGGEST WINS",
+  "big": "IN WORLD CUP HISTORY",
+  "question": "WHO'S NO. 1?"
+ },
+ "items": [
+  {
+   "rank": 10,
+   "name": "SPAIN",
+   "full": "Spain 7–0 Costa Rica",
+   "value": 7,
+   "years": "2022 World Cup",
+   "country": "7–0 vs Costa Rica",
+   "note": "SPAIN'S BIGGEST WORLD CUP WIN"
+  },
+  {
+   "rank": 9,
+   "name": "PORTUGAL",
+   "full": "Portugal 7–0 North Korea",
+   "value": 7,
+   "years": "2010 World Cup",
+   "country": "7–0 vs North Korea",
+   "note": "SIX DIFFERENT SCORERS"
+  },
+  {
+   "rank": 8,
+   "name": "POLAND",
+   "full": "Poland 7–0 Haiti",
+   "value": 7,
+   "years": "1974 World Cup",
+   "country": "7–0 vs Haiti",
+   "note": "SZARMACH HAT-TRICK"
+  },
+  {
+   "rank": 7,
+   "name": "URUGUAY",
+   "full": "Uruguay 7–0 Scotland",
+   "value": 7,
+   "years": "1954 World Cup",
+   "country": "7–0 vs Scotland",
+   "note": "5 TEAMS HAVE WON 7–0"
+  },
+  {
+   "rank": 6,
+   "name": "GERMANY",
+   "full": "Germany 8–0 Saudi Arabia",
+   "value": 8,
+   "years": "2002 World Cup",
+   "country": "8–0 vs Saudi Arabia",
+   "note": "KLOSE HAT-TRICK"
+  },
+  {
+   "rank": 5,
+   "name": "URUGUAY",
+   "full": "Uruguay 8–0 Bolivia",
+   "value": 8,
+   "years": "1950 World Cup",
+   "country": "8–0 vs Bolivia",
+   "note": "MÍGUEZ HAT-TRICK"
+  },
+  {
+   "rank": 4,
+   "name": "SWEDEN",
+   "full": "Sweden 8–0 Cuba",
+   "value": 8,
+   "years": "1938 World Cup",
+   "country": "8–0 vs Cuba",
+   "note": "TWO HAT-TRICKS IN ONE GAME"
+  },
+  {
+   "rank": 3,
+   "name": "YUGOSLAVIA",
+   "full": "Yugoslavia 9–0 Zaire",
+   "value": 9,
+   "years": "1974 World Cup",
+   "country": "9–0 vs Zaire",
+   "note": "9 GOALS, 7 DIFFERENT SCORERS"
+  },
+  {
+   "rank": 2,
+   "name": "HUNGARY",
+   "full": "Hungary 9–0 South Korea",
+   "value": 9,
+   "years": "1954 World Cup",
+   "country": "9–0 vs South Korea",
+   "note": "KOREA THEN LOST 7–0 TO TURKEY"
+  },
+  {
+   "rank": 1,
+   "name": "HUNGARY",
+   "full": "Hungary 10–1 El Salvador",
+   "value": 9,
+   "years": "1982 World Cup",
+   "country": "10–1 vs El Salvador",
+   "note": "THE ONLY TEAM EVER TO SCORE 10"
+  }
+ ],
+ "end": {
+  "one": {
+   "big": "HUNGARY 10–1 EL SALVADOR",
+   "small": "THE BIGGEST WORLD CUP WIN EVER"
+  },
+  "two": {
+   "big": "WHICH ONE DO YOU REMEMBER?",
+   "small": "COMMENT BELOW",
+   "tiny": "Follow for the next top 10"
+  },
+  "foot": "Source: Wikipedia, men's World Cup 1930–2026, as of 31 December 2026."
+ },
+ "music": {
+  "file": "assets/music/dark-moment-dark-epic-trailer-e-erkut.mp3",
+  "credit": "Music: \"Dark Moment - Dark Epic Trailer\" by E. Erkut (CC BY 3.0)",
+  "pulse": 1.125,
+  "phase": 0.88,
+  "hook_pulses": 3,
+  "end_pulses": 6,
+  "end_beats": 10,
+  "entry_pulse_index": 16
+ },
+ "caption": "The 10 biggest wins in World Cup history ⚽ Hungary 10–1, Yugoslavia 9–0, Germany 8–0… which one do you remember? 👇\n#worldcup #football #soccer #fifaworldcup #records\nMusic: \"Dark Moment - Dark Epic Trailer\" by E. Erkut (CC BY 3.0)"
+}
